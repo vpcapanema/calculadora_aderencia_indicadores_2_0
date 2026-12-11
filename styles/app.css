@@ -37,6 +37,21 @@ body.app-template-page {
 .page-hero__badge { display:block; margin-top:3.2px; padding:0; border:0; border-radius:0; background:none; color:#fff; font-family:"Segoe UI","Aptos","Helvetica Neue",Arial,sans-serif; font-size:13.44px; font-weight:600; line-height:1.55; letter-spacing:.336px; }
 @media (max-width:768px) { .vw-header.page-hero .vw-header__title { font-size:18.4px; } }
 
+/* Hero com o icone da aplicacao a esquerda, na altura de todo o bloco de texto
+   (titulo, descricao e selo), e o texto alinhado a esquerda junto ao icone.
+   Tamanho inicial do icone; scripts/hero-icone.js o ajusta a altura exata do texto. */
+.vw-header.page-hero .vw-header__left.page-hero__grupo { flex-direction:row; align-items:stretch; justify-content:flex-start; gap:16px; text-align:left; }
+.vw-header.page-hero .page-hero__grupo > .page-hero__icon { flex:none; align-self:flex-start; display:block; width:84px; height:84px; font-size:inherit; }
+.vw-header.page-hero .page-hero__grupo > .page-hero__icon img { width:100%; height:100%; object-fit:contain; }
+.vw-header.page-hero .page-hero__grupo > .page-hero__texto { flex:1 1 auto; min-width:0; display:flex; flex-direction:column; align-items:flex-start; }
+.vw-header.page-hero .page-hero__grupo .vw-header__title { justify-content:flex-start; text-align:left; }
+.vw-header.page-hero .page-hero__grupo .vw-header__desc,
+.vw-header.page-hero .page-hero__grupo .page-hero__badge { text-align:left; }
+@media (max-width:768px) {
+  .vw-header.page-hero .page-hero__grupo { gap:12px; }
+  .vw-header.page-hero .page-hero__grupo > .page-hero__icon { width:40px !important; height:40px !important; }
+}
+
 .app-shell {
   padding-top: 0;
   padding-bottom: 2.25rem;
