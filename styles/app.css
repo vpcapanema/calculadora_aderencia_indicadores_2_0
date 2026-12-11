@@ -33,6 +33,7 @@ body.app-template-page {
 .vw-header.page-hero .vw-header__desc { margin:0; color:#fff; text-align:center; font-family:"Segoe UI","Aptos","Helvetica Neue",Arial,sans-serif; font-size:13.44px; line-height:1.55; }
 .page-hero__icon { display:inline-flex; align-items:center; justify-content:center; color:#3ec26e; font-size:24px; line-height:1; }
 .page-hero__icon svg { width:1em; height:1em; fill:currentColor; }
+.page-hero__icon img { display:block; width:1em; height:1em; object-fit:contain; }
 .page-hero__badge { display:block; margin-top:3.2px; padding:0; border:0; border-radius:0; background:none; color:#fff; font-family:"Segoe UI","Aptos","Helvetica Neue",Arial,sans-serif; font-size:13.44px; font-weight:600; line-height:1.55; letter-spacing:.336px; }
 @media (max-width:768px) { .vw-header.page-hero .vw-header__title { font-size:18.4px; } }
 
